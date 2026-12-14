@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1634191700712390657",
+    "conversation_id": "2123441587334344720",
+    "created_at": "2026-11-21T02:23:25.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T03:23:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123965476044992732"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114618678717415424",
+          "start": 0,
+          "username": "ayanamiloveea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123965476044992732",
+    "in_reply_to_user_id": "2114618678717415424",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123441587334344720",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ayanamiloveea 我蹲一下"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123441573379919872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EqbUAAIy90.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1554,
+        "media_key": "3_2123441573375733760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EpbcAACeEw.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1918,
+        "media_key": "3_2123441573329567744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EebAAARwlb.jpg",
+        "width": 1182
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123441573375737856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EpbgAASyaQ.jpg",
+        "width": 1542
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634191700712390657",
+        "conversation_id": "2123441587334344720",
+        "created_at": "2026-11-21T02:23:25.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T03:23:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123965476044992732"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114618678717415424",
+              "start": 0,
+              "username": "ayanamiloveea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123965476044992732",
+        "in_reply_to_user_id": "2114618678717415424",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123441587334344720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ayanamiloveea 我蹲一下"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123441573379919872",
+            "3_2123441573375733760",
+            "3_2123441573329567744",
+            "3_2123441573375737856"
+          ]
+        },
+        "author_id": "2114618678717415424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2123441587334344720",
+        "created_at": "2026-11-19T15:41:40.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:41:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123441587334344720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/1",
+              "media_key": "3_2123441573379919872",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/2",
+              "media_key": "3_2123441573375733760",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/3",
+              "media_key": "3_2123441573329567744",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/4",
+              "media_key": "3_2123441573375737856",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123441587334344720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123441573379919872"
+          },
+          {
+            "media_key": "3_2123441573375733760"
+          },
+          {
+            "media_key": "3_2123441573329567744"
+          },
+          {
+            "media_key": "3_2123441573375737856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1961,
+          "like_count": 63,
+          "quote_count": 0,
+          "reply_count": 46,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "【转抽】fys2t小提琴曲（pr80+ym+其他解离剂混合物）\n=电子苹果 寻找同类互关\n二游孝月孝粥中\nod/cosplay/bjd/jiraikei\n其他属性见p2\n11.21开奖 需要🫙🐷💖转帖 https://t.co/UO4jRjcdv0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "我的狗@WuYiyi115\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "WuYiyi115"
+              },
+              {
+                "end": 38,
+                "start": 22,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 49,
+                "start": 39,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 59,
+                "start": 50,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 69,
+                "start": 60,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 79,
+                "start": 70,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2123965476044992732",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 514,
+          "following_count": 405,
+          "like_count": 2119,
+          "listed_count": 1,
+          "media_count": 144,
+          "tweet_count": 1363
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-26T07:23:31.000Z",
+        "description": "别再封我了…od/cosplay/jiraikei 随缘更新 互动多",
+        "id": "2114618678717415424",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2123812330815566012",
+        "name": "Electric Ringo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114618678717415424/1793633468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114619061711900672/wyg8JWsa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101,
+          "following_count": 68,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 55
+        },
+        "url": "",
+        "username": "ayanamiloveea",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

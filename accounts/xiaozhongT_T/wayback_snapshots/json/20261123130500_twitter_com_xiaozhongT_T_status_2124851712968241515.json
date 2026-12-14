@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1634191700712390657",
+    "conversation_id": "2124851712968241515",
+    "created_at": "2026-11-23T13:05:00.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T14:05:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124851712968241515"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061887387266125824",
+          "start": 3,
+          "username": "Kumorimomoko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124851712968241515",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124495910679769289",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kumorimomoko: 中国互联网素质下降是从2020年开始的，很多人以为是疫情，实际是因为2020年是偶像梦幻祭2国服开服时间"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634191700712390657",
+        "conversation_id": "2124851712968241515",
+        "created_at": "2026-11-23T13:05:00.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:05:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124851712968241515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061887387266125824",
+              "start": 3,
+              "username": "Kumorimomoko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124851712968241515",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124495910679769289",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kumorimomoko: 中国互联网素质下降是从2020年开始的，很多人以为是疫情，实际是因为2020年是偶像梦幻祭2国服开服时间"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061887387266125824",
+        "conversation_id": "2124495910679769289",
+        "created_at": "2026-11-22T13:31:10.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:31:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124495910679769289"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124495910679769289",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2688,
+          "like_count": 89,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "中国互联网素质下降是从2020年开始的，很多人以为是疫情，实际是因为2020年是偶像梦幻祭2国服开服时间"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "我的狗@WuYiyi115\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "WuYiyi115"
+              },
+              {
+                "end": 38,
+                "start": 22,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 49,
+                "start": 39,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 59,
+                "start": 50,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 69,
+                "start": 60,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 79,
+                "start": 70,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2124851712968241515",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 514,
+          "following_count": 407,
+          "like_count": 2119,
+          "listed_count": 1,
+          "media_count": 144,
+          "tweet_count": 1366
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-02T19:08:37.000Z",
+        "description": "桃糍/Kumori｜爱好欧迪歌手日风早巽｜你的态度=我的态度｜不回你评论是因为我智商低不知道该回什么｜友一切除了对我有恶意的\n希望大家都能幸福\n🚪52纯绿可以获得一个电子宠物\n男朋友@zka2in",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 91,
+                "username": "zka2in"
+              }
+            ]
+          }
+        },
+        "id": "2061887387266125824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124843041597067538",
+        "name": "普瑞巴林老婆",
+        "pinned_tweet_id": "2124785165797138718",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061887387266125824/1793435006",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120110132952702976/jrNhCnC2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 802,
+          "following_count": 426,
+          "like_count": 687,
+          "listed_count": 1,
+          "media_count": 171,
+          "tweet_count": 1507
+        },
+        "url": "",
+        "username": "Kumorimomoko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

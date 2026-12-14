@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1634191700712390657",
+    "conversation_id": "2119636681892540558",
+    "created_at": "2026-11-26T05:17:11.000Z",
+    "display_text_range": [
+      12,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T06:17:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125821145723338852"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2013289751260835850",
+          "start": 0,
+          "username": "Linde41011"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125821145723338852",
+    "in_reply_to_user_id": "2013289751260835850",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125791790091673892",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Linde41011 你第一次吃吗 我的建议是别碰这药 我是因为愈美戒断才吃的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634191700712390657",
+        "conversation_id": "2119636681892540558",
+        "created_at": "2026-11-26T05:17:11.000Z",
+        "display_text_range": [
+          12,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T06:17:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125821145723338852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2013289751260835850",
+              "start": 0,
+              "username": "Linde41011"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125821145723338852",
+        "in_reply_to_user_id": "2013289751260835850",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125791790091673892",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Linde41011 你第一次吃吗 我的建议是别碰这药 我是因为愈美戒断才吃的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013289751260835850",
+        "conversation_id": "2119636681892540558",
+        "created_at": "2026-11-26T03:20:32.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T04:20:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125791790091673892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1634191700712390657",
+              "start": 0,
+              "username": "xiaozhongT_T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125791790091673892",
+        "in_reply_to_user_id": "1634191700712390657",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119636681892540558",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaozhongT_T 感觉如何啊。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "我的狗@WuYiyi115\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "WuYiyi115"
+              },
+              {
+                "end": 38,
+                "start": 22,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 49,
+                "start": 39,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 59,
+                "start": 50,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 69,
+                "start": 60,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 79,
+                "start": 70,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2125821145723338852",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 515,
+          "following_count": 408,
+          "like_count": 2118,
+          "listed_count": 1,
+          "media_count": 144,
+          "tweet_count": 1366
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-19T16:37:45.000Z",
+        "description": "",
+        "id": "2013289751260835850",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125791790091673892",
+        "name": "我就是喜欢短发女",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013289751260835850/1770039824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013289852976902152/LG6KftIV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 16,
+          "like_count": 23,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "Linde41011",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1634191700712390657",
+    "conversation_id": "2117636827293307024",
+    "created_at": "2026-11-12T04:32:42.000Z",
+    "display_text_range": [
+      24,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T05:32:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120736519317262394"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1813582665196392448",
+          "start": 0,
+          "username": "JunChai3658"
+        },
+        {
+          "end": 23,
+          "id": "1946359686107955200",
+          "start": 13,
+          "username": "LZhou5045"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120736519317262394",
+    "in_reply_to_user_id": "1813582665196392448",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120515870489563176",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JunChai3658 @LZhou5045 微信号开手机号"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634191700712390657",
+        "conversation_id": "2117636827293307024",
+        "created_at": "2026-11-12T04:32:42.000Z",
+        "display_text_range": [
+          24,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T05:32:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120736519317262394"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1813582665196392448",
+              "start": 0,
+              "username": "JunChai3658"
+            },
+            {
+              "end": 23,
+              "id": "1946359686107955200",
+              "start": 13,
+              "username": "LZhou5045"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120736519317262394",
+        "in_reply_to_user_id": "1813582665196392448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120515870489563176",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JunChai3658 @LZhou5045 微信号开手机号"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1813582665196392448",
+        "conversation_id": "2117636827293307024",
+        "created_at": "2026-11-11T13:55:55.000Z",
+        "display_text_range": [
+          25,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:55:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120515870489563176"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1946359686107955200",
+              "start": 0,
+              "username": "LZhou5045"
+            },
+            {
+              "end": 24,
+              "id": "1634191700712390657",
+              "start": 11,
+              "username": "xiaozhongT_T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120515870489563176",
+        "in_reply_to_user_id": "1946359686107955200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118020423208308799",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LZhou5045 @xiaozhongT_T 原贴是什么"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "我的狗@WuYiyi115\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "WuYiyi115"
+              },
+              {
+                "end": 38,
+                "start": 22,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 49,
+                "start": 39,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 59,
+                "start": 50,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 69,
+                "start": 60,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 79,
+                "start": 70,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2120736519317262394",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 510,
+          "following_count": 399,
+          "like_count": 2122,
+          "listed_count": 1,
+          "media_count": 144,
+          "tweet_count": 1352
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-17T14:33:07.000Z",
+        "description": "",
+        "id": "1813582665196392448",
+        "is_identity_verified": false,
+        "location": "在您附近",
+        "most_recent_tweet_id": "2120515870489563176",
+        "name": "器官移植乾医生",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813582665196392448/1725649153",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101324485777608705/zxUwL-qX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 55,
+          "like_count": 225,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 45
+        },
+        "url": "",
+        "username": "JunChai3658",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-19T00:01:42.000Z",
+        "description": "",
+        "id": "1946359686107955200",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2118020423208308799",
+        "name": "MQH",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061099893519990784/jp91ccC__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 2,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "LZhou5045",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

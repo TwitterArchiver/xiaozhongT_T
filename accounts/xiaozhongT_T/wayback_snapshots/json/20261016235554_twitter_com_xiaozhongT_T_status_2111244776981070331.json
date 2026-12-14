@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1634191700712390657",
+    "conversation_id": "2111244776981070331",
+    "created_at": "2026-10-16T23:55:54.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T00:55:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111244776981070331"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shitimtiredx1/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/shitimtiredx1/status/2110588121327063225",
+          "start": 9,
+          "url": "https://t.co/Hs5tR5E9Ht"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111244776981070331",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110588121327063225",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "握草啊求你别说了 https://t.co/Hs5tR5E9Ht"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634191700712390657",
+        "conversation_id": "2111244776981070331",
+        "created_at": "2026-10-16T23:55:54.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T00:55:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111244776981070331"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shitimtiredx1/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/shitimtiredx1/status/2110588121327063225",
+              "start": 9,
+              "url": "https://t.co/Hs5tR5E9Ht"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111244776981070331",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110588121327063225",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "握草啊求你别说了 https://t.co/Hs5tR5E9Ht"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1921808692204453888",
+        "conversation_id": "2110588121327063225",
+        "created_at": "2026-10-15T04:26:35.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:26:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110588121327063225"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110588121327063225",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 124,
+          "impression_count": 38155,
+          "like_count": 1841,
+          "quote_count": 42,
+          "reply_count": 59,
+          "retweet_count": 326
+        },
+        "reply_settings": "everyone",
+        "text": "你终于治好那个病啦？你想成长了吗？你准备站起来重新来一次吗？真的假的呀？那些天被你耽误的学业怎么办啊？你磕药伤害的身体怎么办啊？你家里给你的那些开销你怎么还啊？你逝去的青春怎么办啊？你怎么又开始哭了？原来你的病没好啊，不早说"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "向死而生\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 13,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 40,
+                "start": 30,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 50,
+                "start": 41,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 60,
+                "start": 51,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 70,
+                "start": 61,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2111244776981070331",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 514,
+          "following_count": 394,
+          "like_count": 2092,
+          "listed_count": 1,
+          "media_count": 142,
+          "tweet_count": 1328
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-12T06:04:43.000Z",
+        "description": "🚪128",
+        "id": "1921808692204453888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111051651616481649",
+        "name": "狠话太逼真",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1921808692204453888/1784735952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079959279969419264/nPyav38G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 316,
+          "following_count": 46,
+          "like_count": 457,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 352
+        },
+        "url": "",
+        "username": "shitimtiredx1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

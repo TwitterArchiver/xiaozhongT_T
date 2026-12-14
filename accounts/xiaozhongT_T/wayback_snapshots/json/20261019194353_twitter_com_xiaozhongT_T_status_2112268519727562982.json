@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1634191700712390657",
+    "conversation_id": "2111896235858952664",
+    "created_at": "2026-10-19T19:43:53.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T20:43:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112268519727562982"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1991025043359608833",
+          "start": 0,
+          "username": "_wmryq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112268519727562982",
+    "in_reply_to_user_id": "1991025043359608833",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111896235858952664",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_wmryq 好可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13686,
+        "height": 720,
+        "media_key": "13_2111896187360169984",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111896187360169984/img/o-cWqB85KkQCHhpd.jpg",
+        "public_metrics": {
+          "view_count": 52
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111896187360169984/vid/avc1/480x270/W--vQeSjsVH3ZJs6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111896187360169984/vid/avc1/640x360/xsjcNo1tqoW8Y_zK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111896187360169984/vid/avc1/1280x720/qJjaYdcnfkdBNsOy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111896187360169984/pl/Uo6_3evf7LvUg2q5.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634191700712390657",
+        "conversation_id": "2111896235858952664",
+        "created_at": "2026-10-19T19:43:53.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T20:43:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112268519727562982"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1991025043359608833",
+              "start": 0,
+              "username": "_wmryq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112268519727562982",
+        "in_reply_to_user_id": "1991025043359608833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111896235858952664",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_wmryq 好可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111896187360169984"
+          ]
+        },
+        "author_id": "1991025043359608833",
+        "conversation_id": "2111896235858952664",
+        "created_at": "2026-10-18T19:04:34.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T20:04:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111896235858952664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iGQQHwtFOE",
+              "end": 64,
+              "expanded_url": "https://x.com/_wmryq/status/2111896235858952664/video/1",
+              "media_key": "13_2111896187360169984",
+              "start": 41,
+              "url": "https://t.co/iGQQHwtFOE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111896235858952664",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111896187360169984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 75,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "This is makeup effects.\n\n不准虐鼠你这个贱婊快暴毙吧！～ https://t.co/iGQQHwtFOE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "我的狗@WuYiyi115\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "WuYiyi115"
+              },
+              {
+                "end": 38,
+                "start": 22,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 49,
+                "start": 39,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 59,
+                "start": 50,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 69,
+                "start": 60,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 79,
+                "start": 70,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2112268519727562982",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 513,
+          "following_count": 394,
+          "like_count": 2109,
+          "listed_count": 1,
+          "media_count": 143,
+          "tweet_count": 1331
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-19T06:06:33.000Z",
+        "description": "找一个爱我的剥皮仓鼠猫@Xunn_kitten\n互fo大歡迎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "Xunn_kitten"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xunn_kitten/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xunn_kitten/clo",
+                "start": 0,
+                "url": "https://t.co/175yMztR7o"
+              }
+            ]
+          }
+        },
+        "id": "1991025043359608833",
+        "is_identity_verified": false,
+        "location": "成为超级好朋友🧸非互fo 288/520/5200🚪",
+        "most_recent_tweet_id": "2112238487126913162",
+        "name": "_",
+        "pinned_tweet_id": "2108274723939578204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991025043359608833/1792349849",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111894392852357120/oB2ZXgH2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 866,
+          "like_count": 2742,
+          "listed_count": 0,
+          "media_count": 271,
+          "tweet_count": 1616
+        },
+        "url": "https://t.co/175yMztR7o",
+        "username": "_wmryq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

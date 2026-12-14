@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109590027172982784"
+      ]
+    },
+    "author_id": "1634191700712390657",
+    "conversation_id": "2109590052091437080",
+    "created_at": "2026-10-12T10:20:37.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T11:20:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109590052091437080"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/iEAchaZVrV",
+          "end": 29,
+          "expanded_url": "https://x.com/xiaozhongT_T/status/2109590052091437080/video/1",
+          "media_key": "13_2109590027172982784",
+          "start": 6,
+          "url": "https://t.co/iEAchaZVrV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109590052091437080",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2109590027172982784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "老公你好美 https://t.co/iEAchaZVrV"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2229,
+        "height": 960,
+        "media_key": "13_2109590027172982784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109590027172982784/img/lmqwUf-k3M8PtFEq.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109590027172982784/vid/avc1/320x426/g1rGiHDdhy9aArPb.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109590027172982784/vid/avc1/480x640/kwkP_Z08FIKj5rxF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109590027172982784/vid/avc1/720x960/8-FiazAlhB9k4tzR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109590027172982784/pl/sCbAMsxJ4CaSnAxz.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109590027172982784"
+          ]
+        },
+        "author_id": "1634191700712390657",
+        "conversation_id": "2109590052091437080",
+        "created_at": "2026-10-12T10:20:37.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:20:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109590052091437080"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iEAchaZVrV",
+              "end": 29,
+              "expanded_url": "https://x.com/xiaozhongT_T/status/2109590052091437080/video/1",
+              "media_key": "13_2109590027172982784",
+              "start": 6,
+              "url": "https://t.co/iEAchaZVrV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109590052091437080",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109590027172982784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老公你好美 https://t.co/iEAchaZVrV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "向死而生\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 13,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 40,
+                "start": 30,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 50,
+                "start": 41,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 60,
+                "start": 51,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 70,
+                "start": 61,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2109590052091437080",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 513,
+          "following_count": 387,
+          "like_count": 2089,
+          "listed_count": 1,
+          "media_count": 142,
+          "tweet_count": 1318
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

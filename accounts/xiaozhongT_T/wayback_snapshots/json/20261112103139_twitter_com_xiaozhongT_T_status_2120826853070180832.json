@@ -1,0 +1,447 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120783454522724353",
+        "3_2120783454522724352",
+        "3_2120783454518542336"
+      ],
+      "media_source_tweet_id": [
+        "2120783474118586675",
+        "2120783474118586675",
+        "2120783474118586675"
+      ]
+    },
+    "author_id": "1634191700712390657",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120826853070180832",
+    "created_at": "2026-11-12T10:31:39.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:31:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120826853070180832"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2086520886773915648",
+          "start": 3,
+          "username": "Crossroad96102"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/T03Q5I3PZR",
+          "end": 106,
+          "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+          "media_key": "3_2120783454522724353",
+          "start": 83,
+          "url": "https://t.co/T03Q5I3PZR"
+        },
+        {
+          "display_url": "pic.x.com/T03Q5I3PZR",
+          "end": 106,
+          "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+          "media_key": "3_2120783454522724352",
+          "start": 83,
+          "url": "https://t.co/T03Q5I3PZR"
+        },
+        {
+          "display_url": "pic.x.com/T03Q5I3PZR",
+          "end": 106,
+          "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+          "media_key": "3_2120783454518542336",
+          "start": 83,
+          "url": "https://t.co/T03Q5I3PZR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120826853070180832",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120783454522724353"
+      },
+      {
+        "media_key": "3_2120783454522724352"
+      },
+      {
+        "media_key": "3_2120783454518542336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120783474118586675",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Crossroad96102: 开放门槛 求帮扩求转发我想活下去\ndm 口令红包～\np3 是赞赏码也可以当喂猪了谢谢你谢谢你\n主页在抽愈美片可以转发参与一下 https://t.co/T03Q5I3PZR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2120783454522724353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6JUMRaUAEA9PG.jpg",
+        "width": 768
+      },
+      {
+        "height": 766,
+        "media_key": "3_2120783454522724352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6JUMRaUAAVWAA.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2120783454518542336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6JUMQagAAr1Yu.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120783454522724353",
+            "3_2120783454522724352",
+            "3_2120783454518542336"
+          ],
+          "media_source_tweet_id": [
+            "2120783474118586675",
+            "2120783474118586675",
+            "2120783474118586675"
+          ]
+        },
+        "author_id": "1634191700712390657",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120826853070180832",
+        "created_at": "2026-11-12T10:31:39.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:31:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120826853070180832"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2086520886773915648",
+              "start": 3,
+              "username": "Crossroad96102"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/T03Q5I3PZR",
+              "end": 106,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+              "media_key": "3_2120783454522724353",
+              "start": 83,
+              "url": "https://t.co/T03Q5I3PZR"
+            },
+            {
+              "display_url": "pic.x.com/T03Q5I3PZR",
+              "end": 106,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+              "media_key": "3_2120783454522724352",
+              "start": 83,
+              "url": "https://t.co/T03Q5I3PZR"
+            },
+            {
+              "display_url": "pic.x.com/T03Q5I3PZR",
+              "end": 106,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+              "media_key": "3_2120783454518542336",
+              "start": 83,
+              "url": "https://t.co/T03Q5I3PZR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120826853070180832",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120783454522724353"
+          },
+          {
+            "media_key": "3_2120783454522724352"
+          },
+          {
+            "media_key": "3_2120783454518542336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120783474118586675",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Crossroad96102: 开放门槛 求帮扩求转发我想活下去\ndm 口令红包～\np3 是赞赏码也可以当喂猪了谢谢你谢谢你\n主页在抽愈美片可以转发参与一下 https://t.co/T03Q5I3PZR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120783454522724353",
+            "3_2120783454522724352",
+            "3_2120783454518542336"
+          ]
+        },
+        "author_id": "2086520886773915648",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120783474118586675",
+        "created_at": "2026-11-12T07:39:17.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:39:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120783474118586675"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T03Q5I3PZR",
+              "end": 86,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+              "media_key": "3_2120783454522724353",
+              "start": 63,
+              "url": "https://t.co/T03Q5I3PZR"
+            },
+            {
+              "display_url": "pic.x.com/T03Q5I3PZR",
+              "end": 86,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+              "media_key": "3_2120783454522724352",
+              "start": 63,
+              "url": "https://t.co/T03Q5I3PZR"
+            },
+            {
+              "display_url": "pic.x.com/T03Q5I3PZR",
+              "end": 86,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783474118586675/photo/1",
+              "media_key": "3_2120783454518542336",
+              "start": 63,
+              "url": "https://t.co/T03Q5I3PZR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120783474118586675",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120783454522724353"
+          },
+          {
+            "media_key": "3_2120783454522724352"
+          },
+          {
+            "media_key": "3_2120783454518542336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1245,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "开放门槛 求帮扩求转发我想活下去\ndm 口令红包～\np3 是赞赏码也可以当喂猪了谢谢你谢谢你\n主页在抽愈美片可以转发参与一下 https://t.co/T03Q5I3PZR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "我的狗@WuYiyi115\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "WuYiyi115"
+              },
+              {
+                "end": 38,
+                "start": 22,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 49,
+                "start": 39,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 59,
+                "start": 50,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 69,
+                "start": 60,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 79,
+                "start": 70,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2120826853070180832",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 510,
+          "following_count": 400,
+          "like_count": 2122,
+          "listed_count": 1,
+          "media_count": 144,
+          "tweet_count": 1353
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T18:40:29.000Z",
+        "description": "第三世 随缘巡回互关\n可以叫我岚/09/异性恋/lgbt 友好🌈\nbd 确诊/💊🈹🚬/jiraikei/\n喜欢可爱的人 回直 fo 喜欢的 oder",
+        "id": "2086520886773915648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120825477959155925",
+        "name": "ShizukI1iiii",
+        "pinned_tweet_id": "2120557970526548310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086520886773915648/1793041084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120473160378413056/Ng3dBoB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 308,
+          "following_count": 86,
+          "like_count": 21,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 51
+        },
+        "url": "",
+        "username": "Crossroad96102",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

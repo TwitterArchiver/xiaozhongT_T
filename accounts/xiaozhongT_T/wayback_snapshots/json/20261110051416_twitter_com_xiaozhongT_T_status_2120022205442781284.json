@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1634191700712390657",
+    "conversation_id": "2119814529848611158",
+    "created_at": "2026-11-10T05:14:16.000Z",
+    "display_text_range": [
+      11,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T06:14:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120022205442781284"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1655165361044729856",
+          "start": 0,
+          "username": "wang12280"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120022205442781284",
+    "in_reply_to_user_id": "1655165361044729856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119814529848611158",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wang12280 吓哭了和我离得好近"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119814496780726272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWsYDbZWsAA9dv3.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119814496763953152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWsYDbVWwAA8eF2.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634191700712390657",
+        "conversation_id": "2119814529848611158",
+        "created_at": "2026-11-10T05:14:16.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T06:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120022205442781284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1655165361044729856",
+              "start": 0,
+              "username": "wang12280"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120022205442781284",
+        "in_reply_to_user_id": "1655165361044729856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119814529848611158",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wang12280 吓哭了和我离得好近"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119814496780726272",
+            "3_2119814496763953152"
+          ]
+        },
+        "author_id": "1655165361044729856",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119814529848611158",
+        "created_at": "2026-11-09T15:29:02.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:29:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119814529848611158"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aYAcWM5dUD",
+              "end": 42,
+              "expanded_url": "https://x.com/wang12280/status/2119814529848611158/photo/1",
+              "media_key": "3_2119814496780726272",
+              "start": 19,
+              "url": "https://t.co/aYAcWM5dUD"
+            },
+            {
+              "display_url": "pic.x.com/aYAcWM5dUD",
+              "end": 42,
+              "expanded_url": "https://x.com/wang12280/status/2119814529848611158/photo/1",
+              "media_key": "3_2119814496763953152",
+              "start": 19,
+              "url": "https://t.co/aYAcWM5dUD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119814529848611158",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119814496780726272"
+          },
+          {
+            "media_key": "3_2119814496763953152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 130033,
+          "like_count": 57,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家注意这个傻逼。10000%是条子 https://t.co/aYAcWM5dUD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:57:26.000Z",
+        "description": "我的狗@WuYiyi115\n我喜欢我的群友 @Alistai33955292 @luoaa_072 @meiiiTVT @O817Xiao @usiisjkj",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "WuYiyi115"
+              },
+              {
+                "end": 38,
+                "start": 22,
+                "username": "Alistai33955292"
+              },
+              {
+                "end": 49,
+                "start": 39,
+                "username": "luoaa_072"
+              },
+              {
+                "end": 59,
+                "start": 50,
+                "username": "meiiiTVT"
+              },
+              {
+                "end": 69,
+                "start": 60,
+                "username": "O817Xiao"
+              },
+              {
+                "end": 79,
+                "start": 70,
+                "username": "usiisjkj"
+              }
+            ]
+          }
+        },
+        "id": "1634191700712390657",
+        "is_identity_verified": false,
+        "location": "月亮",
+        "most_recent_tweet_id": "2120022205442781284",
+        "name": "柊檩川",
+        "pinned_tweet_id": "2045794932137336885",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634191700712390657/1790766396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108502863978860544/v2NgSnAI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 510,
+          "following_count": 401,
+          "like_count": 2125,
+          "listed_count": 1,
+          "media_count": 144,
+          "tweet_count": 1352
+        },
+        "url": "",
+        "username": "xiaozhongT_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-07T10:59:16.000Z",
+        "description": "支持亞太地區大麻合法化。支持中國學生運動、民主運動！中國民主戰士，右翼份子。農業學生種植大麻，後續會出售大麻。帖子僅供參考，新手勿用",
+        "id": "1655165361044729856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120019587236556895",
+        "name": "黄人牙膏（weed）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1655165361044729856/1755432723",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114649280921337856/qZdcrWAK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 556,
+          "like_count": 221,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 184
+        },
+        "url": "",
+        "username": "wang12280",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
